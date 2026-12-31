@@ -1,0 +1,7 @@
+⚠ [2012/2014] Built Definitions.Def_TCS500_A_Foundations (15s)
+warning: Definitions/Def_TCS500_A_Foundations.lean:17:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Order.Lattice.Nat
+✔ [2013/2014] Built Definitions.Def_TCS500_A_Automata (10s)
+✔ [2014/2014] Built Definitions.Def_TCS500_A_Network (10s)
+Build completed successfully (2014 jobs).

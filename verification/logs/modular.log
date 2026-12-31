@@ -1,0 +1,212 @@
+Verified 18 fixed files and 3 Lean definitions.
+Verified 101 ported #285 module hashes.
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checked 9 Git revisions.
++ lake build Reach250
+⚠ [2011/2033] Replayed Definitions.Def_TCS500_A_Foundations
+warning: Definitions/Def_TCS500_A_Foundations.lean:17:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Order.Lattice.Nat
+✔ [2014/2033] Built Reach250.Energy (5.2s)
+⚠ [2015/2033] Built Reach285.Schedule (9.9s)
+warning: Reach285/Schedule.lean:201:23: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [limit, pow_succ, mul_left_comm, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2016/2033] Built Reach250.Potential (20s)
+✔ [2017/2033] Built Reach250.Locality (22s)
+✔ [2018/2033] Built Reach250.Decision (22s)
+✔ [2019/2033] Built Reach250.Projection (14s)
+✔ [2020/2033] Built Reach250.Coins (25s)
+✔ [2021/2038] Built Reach250.BlockCompare (17s)
+✔ [2022/2040] Built Reach285.FiniteWidth (8.9s)
+✔ [2023/2040] Built Reach250.Transfer (12s)
+✔ [2024/2040] Built Reach250.GadgetCore (17s)
+✔ [2025/2085] Built Reach285.ArcSplit (11s)
+✔ [2027/2144] Built Reach285.Energy (3.5s)
+✔ [2028/2144] Built Reach250.GadgetVertex (18s)
+✔ [2029/2144] Built Reach285.OutputGap (22s)
+✔ [2030/2144] Built Reach250.GadgetTopology (10s)
+✔ [2031/2144] Built Reach285.Hellinger (9.8s)
+✔ [2032/2144] Built Reach285.FixedCoins (10s)
+✔ [2033/2144] Built Reach285.Reweight (8.6s)
+✔ [2034/2144] Built Reach285.Marginal (11s)
+✔ [2035/2144] Built Reach285.Samples (13s)
+✔ [2036/2144] Built Reach285.KL (12s)
+✔ [2037/2144] Built Reach250.GadgetRoute (25s)
+✔ [2038/2144] Built Reach285.FairSites (24s)
+✔ [2039/2144] Built Reach285.Rectangle (27s)
+✔ [2040/2144] Built Reach285.Entropy (13s)
+✔ [2041/2144] Built Reach250.GadgetDiameter (22s)
+✔ [2042/2144] Built Reach285.Resample (17s)
+✔ [2043/2144] Built Reach285.ForgetSite (24s)
+✔ [2044/2144] Built Reach285.Switch (17s)
+✔ [2045/2144] Built Reach285.InfoChain (19s)
+✔ [2046/2144] Built Reach285.Grid (12s)
+✔ [2047/2144] Built Reach250.GadgetLayout (23s)
+✔ [2048/2144] Built Reach285.JointInfo (12s)
+✔ [2049/2144] Built Reach285.ForceEvent (26s)
+✔ [2050/2144] Built Reach285.Pinsker (24s)
+✔ [2051/2144] Built Reach285.FiveLayers (11s)
+✔ [2052/2144] Built Reach285.Independent (20s)
+✔ [2053/2144] Built Reach250.GadgetResult (17s)
+✔ [2054/2144] Built Reach285.ConditionalJoint (13s)
+✔ [2055/2144] Built Reach285.Move (14s)
+✔ [2056/2144] Built Reach250.GadgetBatch (10s)
+✔ [2057/2144] Built Reach285.AcceptInfo (12s)
+⚠ [2058/2144] Built Reach250.Scaling (21s)
+warning: Reach250/Scaling.lean:109:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach250/Scaling.lean:114:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach250/Scaling.lean:131:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach250/Scaling.lean:177:30: exponent 8192 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+✔ [2059/2144] Built Reach285.MatrixCost (17s)
+✔ [2060/2144] Built Reach285.Matching (19s)
+✔ [2061/2144] Built Reach250.Ownership (15s)
+✔ [2062/2144] Built Reach285.CorrectionInfo (22s)
+✔ [2063/2144] Built Reach285.BaseBound (17s)
+✔ [2064/2144] Built Reach285.ForceBits (21s)
+✔ [2065/2144] Built Reach285.SwapSites (16s)
+✔ [2066/2144] Built Reach285.SplitDraw (17s)
+✔ [2067/2144] Built Reach285.BaseMatrix (8.8s)
+✔ [2068/2144] Built Reach285.BaseInputs (5.5s)
+✔ [2069/2144] Built Reach285.MarkedLaw (9.1s)
+✔ [2070/2144] Built Reach285.BaseProtocol (10s)
+✔ [2071/2144] Built Reach285.BaseCosts (6.0s)
+✔ [2072/2144] Built Reach285.BaseBudget (10s)
+✔ [2073/2144] Built Reach285.KernelReweight (11s)
+✔ [2074/2144] Built Reach285.BaseTransfer (16s)
+✔ [2075/2144] Built Reach285.BaseAverage (13s)
+✔ [2076/2144] Built Reach285.BaseObservation (11s)
+✔ [2077/2144] Built Reach285.BaseDialogue (8.4s)
+✔ [2078/2144] Built Reach285.BaseSamples (14s)
+✔ [2079/2144] Built Reach285.MultiRound (13s)
+✔ [2080/2144] Built Reach285.BasePadded (14s)
+✔ [2081/2144] Built Reach250.FixedTranscript (10s)
+✔ [2082/2144] Built Reach285.HardnessProperty (15s)
+✔ [2083/2144] Built Reach285.Coordinates (12s)
+⚠ [2084/2144] Built Reach250.BlockProtocol (13s)
+warning: Reach250/BlockProtocol.lean:105:27: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [leftIdeal, result]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach250/BlockProtocol.lean:160:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2085/2144] Built Reach285.DeterministicLaw (13s)
+warning: Reach285/DeterministicLaw.lean:20:10: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2086/2144] Built Reach285.RoundBudget (18s)
+✔ [2087/2144] Built Reach285.ChildProduct (17s)
+✔ [2088/2144] Built Reach285.ChildSampling (15s)
+✔ [2089/2144] Built Reach285.CoordinateBounds (47s)
+✔ [2090/2144] Built Reach285.BaseFamily (37s)
+✔ [2091/2144] Built Reach285.OrFamily (19s)
+✔ [2092/2144] Built Reach285.GeometricEnergy (15s)
+✔ [2093/2144] Built Reach285.SelectBudget (15s)
+✔ [2094/2144] Built Reach285.Directions (18s)
+✔ [2095/2144] Built Reach285.SelectFamily (14s)
+⚠ [2096/2144] Built Reach285.GraphShape (15s)
+warning: Reach285/GraphShape.lean:144:82: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reach285/GraphShape.lean:144:82: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Reach285/GraphShape.lean:149:89: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach285/GraphShape.lean:224:74: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reach285/GraphShape.lean:224:74: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+✔ [2097/2144] Built Reach285.SelectError (11s)
+⚠ [2098/2144] Built Reach285.GraphCoordinates (14s)
+warning: Reach285/GraphCoordinates.lean:51:2: Unused tactic linter: `change _ ↔ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [2099/2144] Built Reach285.CorrectionLaw (9.7s)
+⚠ [2100/2144] Built Reach285.GraphArcs (17s)
+warning: Reach285/GraphArcs.lean:116:52: This simp argument is unused:
+  BasePadded.stage
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BasePadded.publicArc, baseKind] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2101/2144] Built Reach285.GraphBudget (25s)
+warning: Reach285/GraphBudget.lean:133:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach285/GraphBudget.lean:135:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2102/2144] Built Reach285.GraphLocal (16s)
+⚠ [2103/2144] Built Reach285.GraphTrace (21s)
+warning: Reach285/GraphTrace.lean:193:27: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:194:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, startKey, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:211:27: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:212:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, startKey, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:234:27: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:235:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, startKey, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2104/2144] Built Reach285.StateEmbedding (88s)

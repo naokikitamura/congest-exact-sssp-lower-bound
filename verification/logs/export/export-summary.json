@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+      "version": "4.33.1"
+    }
+  },
+  "counts": {
+    "types": 602,
+    "ctors": 753,
+    "recs": 604,
+    "def": 5708,
+    "thm": 14692,
+    "axiom": 3,
+    "opaque": 14,
+    "quot": 4
+  },
+  "declarations": 22380,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "theorem": "solution",
+  "type": "Not AtlasA.TCS6555",
+  "value": "Reach250.sufficient_b_one Reach250.Root.no_linear_weights",
+  "selected_theorems": [
+    "Reach250.Root.no_linear_weights",
+    "Reach250.Root.root_contradiction",
+    "Reach250.sufficient_b_one",
+    "Reach285.RecGraph.root_Hu_small",
+    "solution"
+  ]
+}

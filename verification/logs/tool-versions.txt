@@ -1,0 +1,10 @@
+2026-12-31T07:31:18Z
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+15f6055e299ad5b89345e533cc2192f4cc00f659
+ M lean-toolchain
+7aa17cf6d5aca6a298db935f5a317076db2d1e25
+3f22699b8fd370f97fa9a784f7df7c5decf8e100
+805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5  /workspace/scratch/95d040166ea8/toolwork/lean4export/.lake/build/bin/lean4export
+7af28fabc49b12fbc9b187c06a8ec0f0683cffc90d0b4b8de81e5d9f437af824  /workspace/scratch/95d040166ea8/toolwork/nanoda-recheck/target/release/nanoda_bin
+20486f558ac616c6d8345cc51989723392b491813b26188f93eba5e4e0721de6  /workspace/scratch/95d040166ea8/toolwork/con-ron/target/release/con-ron

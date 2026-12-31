@@ -1,0 +1,2 @@
+# Replay the archived export
+Decompress with `zstd -d solution.ndjson.zst`. Verify with `sha256sum -c solution.sha256`. In the directory containing the decompressed data, copy nanoda.json from ../logs/export/ and invoke the pinned Nanoda binary with that configuration. Run the pinned con-ron binary as `con-ron --verified --jobs=3 solution.ndjson`. See ../REPRODUCE.md and licenses/. Verify both exit status and verdict; the export is not a substitute for regenerating terms from the exact source.
