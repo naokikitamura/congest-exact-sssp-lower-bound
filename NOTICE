@@ -1,0 +1,7 @@
+An AI-led Lean formal disproof candidate for optimal exact SSSP in CONGEST
+Copyright 2026 Naoki Kitamura (original contributions, to the extent covered by copyright).
+Human contributor/contact: Naoki Kitamura. AI contributions are disclosed in docs/AI_AND_REVIEW.md.
+Original code and documentation: Apache License, Version 2.0; the manuscript is separately intended for CC BY 4.0 deposit.
+The three third-party Definitions/ files retain the attribution and Apache-2.0 licensing of Václav Rozhoň and the Prove2Me/Formalpedia export.
+See reference/ORIGIN.md and reference/LICENSE-Formalpedia.txt.
+Reach285/ incorporates shared original work from the related TCS-6556 project; see NOTICE-Shared285.txt and reference/common285.json.

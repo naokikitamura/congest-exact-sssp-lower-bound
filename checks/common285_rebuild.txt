@@ -1,0 +1,680 @@
+⚠ [939/983] Replayed Reach285.Schedule
+warning: Reach285/Schedule.lean:201:23: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [limit, pow_succ, mul_left_comm, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2013/2117] Replayed Definitions.Def_TCS500_A_Foundations
+warning: Definitions/Def_TCS500_A_Foundations.lean:17:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Order.Lattice.Nat
+✔ [2046/2117] Built Reach285.Samples (6.9s)
+✔ [2047/2117] Built Reach285.FiveLayers (10s)
+✔ [2048/2117] Built Reach285.SplitDraw (9.9s)
+✔ [2049/2117] Built Reach285.BaseMatrix (13s)
+✔ [2050/2117] Built Reach285.BaseInputs (18s)
+✔ [2051/2117] Built Reach285.MarkedLaw (18s)
+✔ [2052/2117] Built Reach285.BaseProtocol (19s)
+✔ [2053/2117] Built Reach285.BaseCosts (13s)
+✔ [2054/2117] Built Reach285.BaseBudget (13s)
+✔ [2055/2117] Built Reach285.KernelReweight (11s)
+✔ [2056/2117] Built Reach285.BaseTransfer (12s)
+✔ [2057/2117] Built Reach285.BaseAverage (13s)
+✔ [2058/2117] Built Reach285.BaseObservation (16s)
+✔ [2059/2117] Built Reach285.BaseDialogue (11s)
+✔ [2060/2117] Built Reach285.BaseSamples (16s)
+✔ [2061/2117] Built Reach285.MultiRound (16s)
+✔ [2062/2117] Built Reach285.BasePadded (17s)
+✔ [2063/2117] Built Reach285.HardnessProperty (13s)
+✔ [2064/2117] Built Reach285.Coordinates (29s)
+⚠ [2065/2117] Built Reach285.DeterministicLaw (28s)
+warning: Reach285/DeterministicLaw.lean:20:10: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2066/2117] Built Reach285.RoundBudget (29s)
+✔ [2067/2117] Built Reach285.ChildProduct (31s)
+✔ [2068/2117] Built Reach285.ChildSampling (23s)
+✔ [2069/2117] Built Reach285.BaseFamily (31s)
+✔ [2070/2117] Built Reach285.OrFamily (16s)
+✔ [2071/2117] Built Reach285.CoordinateBounds (58s)
+✔ [2072/2117] Built Reach285.SelectBudget (22s)
+✔ [2073/2117] Built Reach285.Directions (30s)
+✔ [2074/2117] Built Reach285.GeometricEnergy (34s)
+✔ [2075/2117] Built Reach285.SelectFamily (28s)
+⚠ [2076/2117] Built Reach285.GraphShape (33s)
+warning: Reach285/GraphShape.lean:144:82: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reach285/GraphShape.lean:144:82: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Reach285/GraphShape.lean:149:89: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach285/GraphShape.lean:224:74: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reach285/GraphShape.lean:224:74: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+✔ [2077/2117] Built Reach285.SelectError (26s)
+✔ [2078/2117] Built Reach285.CorrectionLaw (16s)
+⚠ [2079/2117] Built Reach285.GraphCoordinates (24s)
+warning: Reach285/GraphCoordinates.lean:51:2: Unused tactic linter: `change _ ↔ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2080/2117] Built Reach285.GraphArcs (32s)
+warning: Reach285/GraphArcs.lean:116:52: This simp argument is unused:
+  BasePadded.stage
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BasePadded.publicArc, baseKind] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2081/2117] Built Reach285.GraphBudget (32s)
+warning: Reach285/GraphBudget.lean:133:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach285/GraphBudget.lean:135:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2082/2117] Built Reach285.GraphLocal (13s)
+✔ [2083/2117] Built Reach285.StateEmbedding (117s)
+⚠ [2084/2117] Built Reach285.GraphTrace (28s)
+warning: Reach285/GraphTrace.lean:193:27: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:194:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, startKey, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:211:27: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:212:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, startKey, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:234:27: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:235:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, startKey, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2085/2117] Built Reach285.SelectorSwitch (13s)
+warning: Reach285/SelectorSwitch.lean:176:0: automatically included section variable(s) unused in theorem `Reach285.SelectorSwitch.info_at`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/SelectorSwitch.lean:200:0: automatically included section variable(s) unused in theorem `Reach285.SelectorSwitch.tv_at`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2086/2117] Built Reach285.TraceSegments (20s)
+✔ [2087/2117] Built Reach285.ChangeProtocol (19s)
+✔ [2088/2117] Built Reach285.TraceEnergy (16s)
+✔ [2089/2117] Built Reach285.ChangeSampling (20s)
+⚠ [2090/2117] Built Reach285.MacroEnergy (27s)
+warning: Reach285/MacroEnergy.lean:48:32: This simp argument is unused:
+  Fin.val_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [virtualIdx, ordinaryIdx, Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.cons_val_zero,
+    Matrix.cons_val_succ, Matrix.cons_val_fin_one, Fin.val_zero, Fin.val_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2091/2117] Built Reach285.WalkBridge (18s)
+warning: Reach285/WalkBridge.lean:112:71: This simp argument is unused:
+  scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Trace.Pt, h0, h1, startKey, finishKey, atPlace, root, pos, Geo.clock, E, energy, Geo.sq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2092/2117] Built Reach285.ChangeLaw (36s)
+warning: Reach285/ChangeLaw.lean:167:0: automatically included section variable(s) unused in theorem `Reach285.ChangeLaw.forget_codes`:
+  [Fintype P]
+  [Fintype C]
+  [Fintype A]
+  [Fintype B]
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq A]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  P] [Fintype
+  C] [Fintype
+  A] [Fintype
+  B] [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq A] [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/ChangeLaw.lean:241:0: automatically included section variable(s) unused in theorem `Reach285.ChangeLaw.supported_prefix`:
+  [Fintype P]
+  [Fintype C]
+  [Fintype A]
+  [Fintype B]
+  [DecidableEq X]
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] [Fintype C] [Fintype A] [Fintype B] [DecidableEq X] [DecidableEq Z] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/ChangeLaw.lean:309:45: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Finset.sum_mul, hz, one_mul, (coinLaw_law N _).mass, mul_one, hx]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/ChangeLaw.lean:309:85: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Finset.sum_mul, hz, one_mul, ← Finset.mul_sum, (coinLaw_law N _).mass, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2093/2117] Built Reach285.LogicalSuccess (15s)
+⚠ [2094/2117] Built Reach285.CheckerEmbedding (28s)
+warning: Reach285/CheckerEmbedding.lean:56:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.context_mass`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerEmbedding.lean:81:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.central_run`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerEmbedding.lean:119:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.run_inserted`:
+  [Fintype S]
+  [Fintype R]
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [Fintype R] [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerEmbedding.lean:269:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.recordChannel_law`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerEmbedding.lean:278:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.early`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerEmbedding.lean:290:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.late`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerEmbedding.lean:301:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.late_decoded`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2095/2117] Built Reach285.LogicalSupport (22s)
+⚠ [2096/2117] Built Reach285.CheckerBudget (20s)
+warning: Reach285/CheckerBudget.lean:24:0: automatically included section variable(s) unused in theorem `Reach285.CheckerBudget.parent_mass`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerBudget.lean:46:0: automatically included section variable(s) unused in theorem `Reach285.CheckerBudget.comparison_law`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2097/2117] Built Reach285.ZeroRecovery (24s)
+⚠ [2098/2117] Built Reach285.CheckerLate (26s)
+warning: Reach285/CheckerLate.lean:36:0: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.swap_mass`:
+  [DecidableEq G]
+  [DecidableEq H]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] [DecidableEq H] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerLate.lean:58:0: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.record_at`:
+  [Fintype H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+  [Fintype P]
+  [Fintype C]
+  [Fintype D]
+  [Fintype E]
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq D]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  H] [Fintype
+  L] [Fintype
+  U] [Fintype
+  V] [Fintype
+  R] [Fintype
+  P] [Fintype
+  C] [Fintype
+  D] [Fintype
+  E] [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq D] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerLate.lean:90:0: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.comparison_group_budget`:
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq D]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq D] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerLate.lean:126:0: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.rect_map`:
+  [DecidableEq X]
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Z] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerLate.lean:162:0: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.truePair_law`:
+  [DecidableEq X]
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Z] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2099/2117] Built Reach285.MixedCopies (18s)
+✔ [2100/2117] Built Reach285.CheckerLateBudget (37s)
+⚠ [2101/2117] Built Reach285.MixedSegments (51s)
+warning: Reach285/MixedSegments.lean:93:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedSegments.lean:94:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedSegments.lean:108:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedSegments.lean:109:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedSegments.lean:129:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedSegments.lean:130:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedSegments.lean:128:90: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2102/2117] Built Reach285.CheckerError (63s)
+warning: Reach285/CheckerError.lean:32:0: automatically included section variable(s) unused in theorem `Reach285.CheckerError.fullRaw_law`:
+  [Fintype S]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerError.lean:117:69: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_sub, mul_one, Finset.sum_sub_distrib, ← Finset.sum_mul, (fullRaw_law B false v).mass,
+    one_mul] at h
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/CheckerError.lean:132:0: automatically included section variable(s) unused in theorem `Reach285.CheckerError.fullWeight_eq`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerError.lean:144:0: automatically included section variable(s) unused in theorem `Reach285.CheckerError.mean_gap`:
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq D]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq D] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerError.lean:197:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach285/CheckerError.lean:225:0: automatically included section variable(s) unused in theorem `Reach285.CheckerError.parent_mix`:
+  [Fintype R]
+  [Fintype P]
+  [Fintype C]
+  [Fintype D]
+  [Fintype E]
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq D]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  R] [Fintype
+  P] [Fintype
+  C] [Fintype
+  D] [Fintype
+  E] [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq D] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerError.lean:251:38: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [push, Function.comp_apply, groupOf]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2103/2117] Built Reach285.Lemma3 (23s)
+⚠ [2104/2117] Built Reach285.MixedPaths (41s)
+warning: Reach285/MixedPaths.lean:88:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach285/MixedPaths.lean:95:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach285/MixedPaths.lean:127:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:128:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:108:73: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reach285/MixedPaths.lean:108:73: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Reach285/MixedPaths.lean:159:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:159:59: This simp argument is unused:
+  liftL
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:160:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:191:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:192:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:223:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:223:65: This simp argument is unused:
+  liftB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:224:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:255:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:256:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:287:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:287:71: This simp argument is unused:
+  liftR
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:288:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2105/2117] Built Reach285.RelabelHardness (15s)
+✔ [2106/2117] Built Reach285.ReverseSuccess (28s)
+✔ [2107/2117] Built Reach285.GraphCorrectness (18s)
+⚠ [2108/2117] Built Reach285.RecursiveSamples (12s)
+warning: Reach285/RecursiveSamples.lean:95:2: exponent 272 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [2109/2117] Built Reach285.TreeNumerics (9.1s)
+warning: Reach285/TreeNumerics.lean:27:2: exponent 68650 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Reach285/TreeNumerics.lean:30:2: exponent 35882 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Reach285/TreeNumerics.lean:45:31: exponent 519 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Reach285/TreeNumerics.lean:60:43: exponent 32768 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [2110/2117] Built Reach285.RecursionTree (14s)
+warning: Reach285/RecursionTree.lean:116:22: exponent 32773 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+✔ [2111/2117] Built Reach285.ConcreteSamples (8.9s)
+⚠ [2112/2117] Built Reach285.PrefixNumerics (17s)
+warning: Reach285/PrefixNumerics.lean:19:21: exponent 35885 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Reach285/PrefixNumerics.lean:36:2: exponent 3637 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Reach285/PrefixNumerics.lean:59:2: exponent 3637 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Reach285/PrefixNumerics.lean:113:6: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reach285/PrefixNumerics.lean:113:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Reach285/PrefixNumerics.lean:128:6: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reach285/PrefixNumerics.lean:128:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Reach285/PrefixNumerics.lean:141:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2113/2117] Built Reach285.LeafNumerics (20s)
+⚠ [2114/2117] Built Reach285.TreeHardness (13s)
+warning: Reach285/TreeHardness.lean:82:38: Variable name `g` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _g
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2115/2117] Built Reach285.RootError (10s)
+✔ [2116/2117] Built Reach285 (7.6s)
+Build completed successfully (2117 jobs).

@@ -1,0 +1,1852 @@
+Verified 18 fixed files and 3 Lean definitions.
+Verified 101 ported #285 module hashes.
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checked 9 Git revisions.
++ lake build Reach250
+⚠ [2011/2033] Replayed Definitions.Def_TCS500_A_Foundations
+warning: Definitions/Def_TCS500_A_Foundations.lean:17:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Order.Lattice.Nat
+⚠ [2028/2033] Replayed Reach250.Scaling
+warning: Reach250/Scaling.lean:109:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach250/Scaling.lean:114:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach250/Scaling.lean:131:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach250/Scaling.lean:177:30: exponent 8192 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [2031/2033] Replayed Reach285.Schedule
+warning: Reach285/Schedule.lean:201:23: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [limit, pow_succ, mul_left_comm, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2086/2138] Replayed Reach285.GraphShape
+warning: Reach285/GraphShape.lean:144:82: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reach285/GraphShape.lean:144:82: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Reach285/GraphShape.lean:149:89: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach285/GraphShape.lean:224:74: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reach285/GraphShape.lean:224:74: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [2087/2138] Replayed Reach285.GraphCoordinates
+warning: Reach285/GraphCoordinates.lean:51:2: Unused tactic linter: `change _ ↔ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2088/2138] Replayed Reach285.GraphArcs
+warning: Reach285/GraphArcs.lean:116:52: This simp argument is unused:
+  BasePadded.stage
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BasePadded.publicArc, baseKind] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2089/2138] Replayed Reach285.GraphBudget
+warning: Reach285/GraphBudget.lean:133:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach285/GraphBudget.lean:135:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2092/2138] Replayed Reach285.GraphTrace
+warning: Reach285/GraphTrace.lean:193:27: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:194:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, startKey, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:211:27: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:212:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, startKey, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:234:27: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/GraphTrace.lean:235:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, startKey, finishKey, liftL, liftB, liftR, atPlace, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2095/2138] Replayed Reach285.MacroEnergy
+warning: Reach285/MacroEnergy.lean:48:32: This simp argument is unused:
+  Fin.val_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [virtualIdx, ordinaryIdx, Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.cons_val_zero,
+    Matrix.cons_val_succ, Matrix.cons_val_fin_one, Fin.val_zero, Fin.val_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2096/2138] Replayed Reach285.WalkBridge
+warning: Reach285/WalkBridge.lean:112:71: This simp argument is unused:
+  scale
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Trace.Pt, h0, h1, startKey, finishKey, atPlace, root, pos, Geo.clock, E, energy, Geo.sq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2103/2138] Replayed Reach285.MixedSegments
+warning: Reach285/MixedSegments.lean:93:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedSegments.lean:94:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedSegments.lean:108:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedSegments.lean:109:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedSegments.lean:129:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedSegments.lean:130:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedSegments.lean:128:90: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2104/2138] Replayed Reach285.MixedPaths
+warning: Reach285/MixedPaths.lean:88:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach285/MixedPaths.lean:95:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach285/MixedPaths.lean:127:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:128:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:108:73: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reach285/MixedPaths.lean:108:73: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Reach285/MixedPaths.lean:159:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:159:59: This simp argument is unused:
+  liftL
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:160:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:191:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:192:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:223:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:223:65: This simp argument is unused:
+  liftB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:224:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:255:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:256:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:287:40: This simp argument is unused:
+  startKey
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, finishKey, liftL, liftB, liftR, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:287:71: This simp argument is unused:
+  liftR
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, layer, Parent.layer, layer_start,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/MixedPaths.lean:288:6: This simp argument is unused:
+  layer_start
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [parentPoint, atPlace, startKey, finishKey, liftL, liftB, liftR, layer, Parent.layer,
+    layer_finish] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2107/2138] Replayed Reach285.RecursiveSamples
+warning: Reach285/RecursiveSamples.lean:95:2: exponent 272 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [2108/2138] Replayed Reach285.TreeNumerics
+warning: Reach285/TreeNumerics.lean:27:2: exponent 68650 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Reach285/TreeNumerics.lean:30:2: exponent 35882 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Reach285/TreeNumerics.lean:45:31: exponent 519 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Reach285/TreeNumerics.lean:60:43: exponent 32768 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [2109/2138] Replayed Reach285.RecursionTree
+warning: Reach285/RecursionTree.lean:116:22: exponent 32773 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [2111/2138] Replayed Reach285.PrefixNumerics
+warning: Reach285/PrefixNumerics.lean:19:21: exponent 35885 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Reach285/PrefixNumerics.lean:36:2: exponent 3637 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Reach285/PrefixNumerics.lean:59:2: exponent 3637 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Reach285/PrefixNumerics.lean:113:6: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reach285/PrefixNumerics.lean:113:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Reach285/PrefixNumerics.lean:128:6: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reach285/PrefixNumerics.lean:128:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Reach285/PrefixNumerics.lean:141:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2114/2138] Replayed Reach285.SelectorSwitch
+warning: Reach285/SelectorSwitch.lean:176:0: automatically included section variable(s) unused in theorem `Reach285.SelectorSwitch.info_at`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/SelectorSwitch.lean:200:0: automatically included section variable(s) unused in theorem `Reach285.SelectorSwitch.tv_at`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2121/2138] Replayed Reach285.ChangeLaw
+warning: Reach285/ChangeLaw.lean:167:0: automatically included section variable(s) unused in theorem `Reach285.ChangeLaw.forget_codes`:
+  [Fintype P]
+  [Fintype C]
+  [Fintype A]
+  [Fintype B]
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq A]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  P] [Fintype
+  C] [Fintype
+  A] [Fintype
+  B] [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq A] [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/ChangeLaw.lean:241:0: automatically included section variable(s) unused in theorem `Reach285.ChangeLaw.supported_prefix`:
+  [Fintype P]
+  [Fintype C]
+  [Fintype A]
+  [Fintype B]
+  [DecidableEq X]
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] [Fintype C] [Fintype A] [Fintype B] [DecidableEq X] [DecidableEq Z] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/ChangeLaw.lean:309:45: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Finset.sum_mul, hz, one_mul, (coinLaw_law N _).mass, mul_one, hx]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/ChangeLaw.lean:309:85: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Finset.sum_mul, hz, one_mul, ← Finset.mul_sum, (coinLaw_law N _).mass, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2122/2138] Replayed Reach285.CheckerEmbedding
+warning: Reach285/CheckerEmbedding.lean:56:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.context_mass`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerEmbedding.lean:81:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.central_run`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerEmbedding.lean:119:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.run_inserted`:
+  [Fintype S]
+  [Fintype R]
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [Fintype R] [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerEmbedding.lean:269:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.recordChannel_law`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerEmbedding.lean:278:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.early`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerEmbedding.lean:290:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.late`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerEmbedding.lean:301:0: automatically included section variable(s) unused in theorem `Reach285.CheckerEmbedding.late_decoded`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2123/2138] Replayed Reach285.CheckerBudget
+warning: Reach285/CheckerBudget.lean:24:0: automatically included section variable(s) unused in theorem `Reach285.CheckerBudget.parent_mass`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerBudget.lean:46:0: automatically included section variable(s) unused in theorem `Reach285.CheckerBudget.comparison_law`:
+  [Fintype H]
+  [DecidableEq H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [DecidableEq H] [Fintype L] [Fintype U] [Fintype V] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2124/2138] Replayed Reach285.CheckerLate
+warning: Reach285/CheckerLate.lean:36:0: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.swap_mass`:
+  [DecidableEq G]
+  [DecidableEq H]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] [DecidableEq H] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerLate.lean:58:0: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.record_at`:
+  [Fintype H]
+  [Fintype L]
+  [Fintype U]
+  [Fintype V]
+  [Fintype R]
+  [Fintype P]
+  [Fintype C]
+  [Fintype D]
+  [Fintype E]
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq D]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  H] [Fintype
+  L] [Fintype
+  U] [Fintype
+  V] [Fintype
+  R] [Fintype
+  P] [Fintype
+  C] [Fintype
+  D] [Fintype
+  E] [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq D] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerLate.lean:90:0: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.comparison_group_budget`:
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq D]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq D] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerLate.lean:126:0: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.rect_map`:
+  [DecidableEq X]
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Z] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerLate.lean:162:0: automatically included section variable(s) unused in theorem `Reach285.CheckerLate.truePair_law`:
+  [DecidableEq X]
+  [DecidableEq Z]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Z] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2125/2138] Replayed Reach285.CheckerError
+warning: Reach285/CheckerError.lean:32:0: automatically included section variable(s) unused in theorem `Reach285.CheckerError.fullRaw_law`:
+  [Fintype S]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerError.lean:117:69: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_sub, mul_one, Finset.sum_sub_distrib, ← Finset.sum_mul, (fullRaw_law B false v).mass,
+    one_mul] at h
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Reach285/CheckerError.lean:132:0: automatically included section variable(s) unused in theorem `Reach285.CheckerError.fullWeight_eq`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerError.lean:144:0: automatically included section variable(s) unused in theorem `Reach285.CheckerError.mean_gap`:
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq D]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq D] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerError.lean:197:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reach285/CheckerError.lean:225:0: automatically included section variable(s) unused in theorem `Reach285.CheckerError.parent_mix`:
+  [Fintype R]
+  [Fintype P]
+  [Fintype C]
+  [Fintype D]
+  [Fintype E]
+  [DecidableEq X]
+  [DecidableEq Z]
+  [DecidableEq P]
+  [DecidableEq C]
+  [DecidableEq D]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  R] [Fintype
+  P] [Fintype
+  C] [Fintype
+  D] [Fintype
+  E] [DecidableEq X] [DecidableEq Z] [DecidableEq P] [DecidableEq C] [DecidableEq D] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Reach285/CheckerError.lean:251:38: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [push, Function.comp_apply, groupOf]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2129/2138] Replayed Reach285.TreeHardness
+warning: Reach285/TreeHardness.lean:82:38: Variable name `g` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _g
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [2131/2138] Replayed Reach285.DeterministicLaw
+warning: Reach285/DeterministicLaw.lean:20:10: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2134/2138] Built Reach250.Ownership (12s)
+⚠ [2135/2138] Built Reach250.SharedLayers (12s)
+warning: Reach250/SharedLayers.lean:30:14: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2136/2138] Built Reach250.RootGadget (6.0s)
+✔ [2137/2138] Built Reach250 (6.4s)
+Build completed successfully (2138 jobs).
++ lake env lean -DautoImplicit=false checks/Target.lean
+AtlasA.TCS6555 : Prop
+¬AtlasA.TCS6555 : Prop
+def AtlasA.TCS6555 : Prop :=
+∀ b ≥ 1,
+  ∃ A B K c,
+    ∀ (n : ℕ) (N : AtlasA.Net n) (id : Fin n → ℕ) (w : Fin n → Fin n → ℕ) (s : Fin n),
+      2 ≤ n →
+        AtlasA.simple N.g →
+          AtlasA.connected N.g →
+            AtlasA.idOK id →
+              AtlasA.weightsOK b N.g w →
+                AtlasA.protocol A N (AtlasA.weightedInput N id w [b, id s]) (some (B * AtlasA.logSize n))
+                  (K * (n.sqrt + AtlasA.diameter N.g) * AtlasA.logSize n ^ c) (1 - 1 / ↑n ^ 3) fun y =>
+                  ∀ (i : Fin n), y i = AtlasA.bin (AtlasA.weightedDist N.g w s i)
+'AtlasA.TCS6555' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lake env lean -DautoImplicit=false checks/Seed.lean
+'Reach250.cut_extend' depends on axioms: [propext, Quot.sound]
+'Reach250.countBound_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.probable_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.common_public_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.sufficient_b_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.id_succ_ok' depends on axioms: [propext]
+'Reach250.success_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.bin_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.read_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.virtual_step_arith' depends on axioms: [propext, Quot.sound]
+'Reach250.macro_step_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.weightedInput_congr' depends on axioms: [propext, Quot.sound]
+'Reach250.localAt_zero_congr' depends on axioms: [propext]
+'Reach250.delivered_length' depends on axioms: [propext]
+'Reach250.localAt_succ_congr' depends on axioms: [propext, Quot.sound]
+'Reach250.localAt_after_answer' depends on axioms: [propext]
+'Reach250.answer_stable' depends on axioms: [propext]
+'Reach250.byRound_pad' depends on axioms: [propext]
+'Reach250.region_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.block_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.central_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.walkCost_cons' depends on axioms: [propext]
+'Reach250.walk_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.weightedDist_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.weightedDist_le_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.weightedDist_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.weightedDist_eq_iff_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.tight_refl' does not depend on any axioms
+'Reach250.tight_prepend' depends on axioms: [propext]
+'Reach250.tight_trans' depends on axioms: [propext]
+'Reach250.project_tight' depends on axioms: [propext]
+'Reach250.lift_directed' depends on axioms: [propext]
+'Reach250.dist_iff_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.countBound_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.decision_on_finite_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.endCol_false' depends on axioms: [propext]
+'Reach250.Gadget.endCol_true' depends on axioms: [propext]
+'Reach250.Gadget.phi_entry' depends on axioms: [propext]
+'Reach250.Gadget.phi_exit' depends on axioms: [propext]
+'Reach250.Gadget.phi_lt' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.phi_lt_budget' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.phi_step_false' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.phi_step_true' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.phi_vertical' depends on axioms: [propext]
+'Reach250.Gadget.phi_layer' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.entry_exit_ne' depends on axioms: [propext]
+'Reach250.Gadget.entry_vertex' depends on axioms: [propext]
+'Reach250.Gadget.exit_vertex' depends on axioms: [propext]
+'Reach250.Gadget.entry_col' depends on axioms: [propext]
+'Reach250.Gadget.exit_col' depends on axioms: [propext]
+'Reach250.Gadget.coreSize_le' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.trackBudget' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.vertex_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.heightPhi_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.tight_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.row_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.row_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.move_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.layer_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.project_light' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.distanceTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.col_le' depends on axioms: [propext]
+'Reach250.Gadget.TrackForward.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.forward_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.forward_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.adj_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.adj_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.positive_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.lightTrack_left_congr' depends on axioms: [propext]
+'Reach250.Gadget.lightTrack_right_congr' depends on axioms: [propext]
+'Reach250.Gadget.light_left_congr' depends on axioms: [propext]
+'Reach250.Gadget.light_right_congr' depends on axioms: [propext]
+'Reach250.Gadget.weight_left_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.weight_right_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.central_weight_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.boundaryEq_mono' depends on axioms: [propext]
+'Reach250.known_at_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.known_in_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.Hops.one' does not depend on any axioms
+'Reach250.Gadget.Hops.trans' depends on axioms: [propext]
+'Reach250.Gadget.Hops.reverse' depends on axioms: [propext]
+'Reach250.Gadget.Hops.to_walk' depends on axioms: [propext]
+'Reach250.Gadget.adj_reverse' depends on axioms: [propext]
+'Reach250.Gadget.column_next' depends on axioms: [propext]
+'Reach250.Gadget.column_path' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.spoke_path' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.branch_path' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.track_centre' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.centre_bound' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.walk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.public_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.public_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Scaling.logSize_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Scaling.square_le_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Scaling.monomial_le_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Scaling.PolyBound.const' depends on axioms: [propext]
+'Reach250.Scaling.PolyBound.linear' depends on axioms: [propext]
+'Reach250.Scaling.PolyBound.add' depends on axioms: [propext, Quot.sound]
+'Reach250.Scaling.PolyBound.mul' depends on axioms: [propext]
+'Reach250.Scaling.PolyBound.pow' depends on axioms: [propext]
+'Reach250.Scaling.PolyBound.eventually_le_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Scaling.r_pos' depends on axioms: [propext]
+'Reach250.Scaling.N_pos' depends on axioms: [propext]
+'Reach250.Scaling.L_pow' depends on axioms: [propext, Quot.sound]
+'Reach250.Scaling.n_pow' depends on axioms: [propext, Quot.sound]
+'Reach250.Scaling.log_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Scaling.sqrt_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Scaling.r_ge_four' depends on axioms: [propext]
+'Reach250.Scaling.four_dvd_r' depends on axioms: [propext, Quot.sound]
+'Reach250.Scaling.T_blocks' depends on axioms: [propext, Quot.sound]
+'Reach250.Scaling.n_ge_two' depends on axioms: [propext, Quot.sound]
+'Reach250.Scaling.block_count' depends on axioms: [propext, Quot.sound]
+'Reach250.Scaling.time_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Scaling.records_fit' depends on axioms: [propext, Quot.sound]
+'Reach250.Scaling.eventual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.TrackForward.delta' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.TrackForward.increase' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.LightTrack.projects' depends on axioms: [propext]
+'Reach250.Gadget.forward_ne' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.adj_symm' depends on axioms: [propext]
+'Reach250.Gadget.adj_irrefl' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.light_forward' depends on axioms: [propext]
+'Reach250.Gadget.light_increase' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.weight_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.potential_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.tight_is_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.publicGraph_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.publicGraph_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.L_pos' does not depend on any axioms
+'Reach250.Gadget.H_pos' does not depend on any axioms
+'Reach250.Gadget.size_ge_two' depends on axioms: [propext, Quot.sound]
+'Reach250.Gadget.net_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.net_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.net_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.net_weightsOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.net_distance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.net_idOK' depends on axioms: [propext]
+'Reach250.Gadget.net_dep_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.net_col_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.initial_left_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.initial_right_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.initial_centre_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.hubDep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.hubCol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.boundary_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.boundary_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.left_reply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.right_reply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.owned_left_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.owned_right_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Gadget.sink_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectFamily.lemma3_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectFamily.lemma3_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectFamily.mesh_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectFamily.lemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.place_start' does not depend on any axioms
+'Reach285.RecGraph.place_finish' does not depend on any axioms
+'Reach285.RecGraph.length_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.layer_start' does not depend on any axioms
+'Reach285.RecGraph.layer_finish' depends on axioms: [propext, Quot.sound]
+'Reach285.RecGraph.time_start' does not depend on any axioms
+'Reach285.RecGraph.time_finish' does not depend on any axioms
+'Reach285.RecGraph.time_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.layer_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.layer_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.layer_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.place_start_unique' depends on axioms: [propext]
+'Reach285.RecGraph.place_finish_unique' depends on axioms: [propext]
+'Reach285.RecGraph.ParentArc.time_step' does not depend on any axioms
+'Reach285.RecGraph.ParentArc.layer_step' depends on axioms: [propext]
+'Reach285.Rectangular.addRect' does not depend on any axioms
+'Reach285.Rectangular.map_injective' does not depend on any axioms
+'Reach285.Rounds.packLast_injective' depends on axioms: [propext, Quot.sound]
+'Reach285.Rounds.prefix_succ' does not depend on any axioms
+'Reach285.Rounds.last_rect' depends on axioms: [Quot.sound]
+'Reach285.Rounds.prefix_rect' depends on axioms: [propext, Quot.sound]
+'Reach285.Rounds.before_rect' depends on axioms: [propext, Quot.sound]
+'Reach285.Rounds.previous_prefix' depends on axioms: [propext, Quot.sound]
+'Reach285.RecGraph.E_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Ordinary.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Bridge.child_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Bridge.ordinaryL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Bridge.ordinaryR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Bridge.left_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Bridge.right_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Bridge.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.sum_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.sum_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.ordinary_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.condInfoBits_le_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.mixture_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.infoBits_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.condInfoBits_le_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.klBits_mixture_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.mixture_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.infoBits_le_cond_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.infoBits_superadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.pow_two_mul' depends on axioms: [propext]
+'Reach285.RecGraph.pow_two_double' depends on axioms: [propext]
+'Reach285.RecGraph.mul_powers3' depends on axioms: [propext]
+'Reach285.RecGraph.mul_powers2' depends on axioms: [propext]
+'Reach285.RecGraph.denom_left' depends on axioms: [propext]
+'Reach285.RecGraph.denom_right' depends on axioms: [propext]
+'Reach285.RecGraph.parent_min' depends on axioms: [propext]
+'Reach285.RecGraph.candidates_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.fibre_slots' depends on axioms: [propext]
+'Reach285.RecGraph.mul_cancel_bound' does not depend on any axioms
+'Reach285.RecGraph.candidates_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Plan.all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.root_all_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.boundRatio_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.boundRatio_stopped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.last_before_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.last_round_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.width_poly' depends on axioms: [propext, Quot.sound]
+'Reach285.RecGraph.prelude_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.W_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.base_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.base_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.leaf_prefix_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.leaf_last_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.leaf_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.lemma7_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectFamily.selector_self' depends on axioms: [propext]
+'Reach285.SelectFamily.selector_other' depends on axioms: [propext]
+'Reach285.SelectFamily.bLaws_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectFamily.raw_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectFamily.raw_zero_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectFamily.channel_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectFamily.parent_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectFamily.early_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectFamily.selector_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.force_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.force_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.force_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.revealed_overwrite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.liftL_group' depends on axioms: [propext]
+'Reach285.RecGraph.liftR_group' depends on axioms: [propext]
+'Reach285.RecGraph.MixedTrace.left_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedTrace.right_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedClass.keepL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedClass.keepR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedTrace.enterL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedTrace.exitL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedTrace.enterB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedTrace.exitB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedTrace.enterR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedTrace.exitR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.label_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.labelLaw_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.swapLabel_twice' depends on axioms: [propext]
+'Reach285.Base.labelLaw_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.label_average_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.switchTrial_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.readTrial_swap' depends on axioms: [propext]
+'Reach285.Base.readTrial_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.switchExpectation_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.readExpectation_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.transfer_average_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.matrixPrior_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.fair_assemble_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.fair_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.extend_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.extend_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.active_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.active_ignore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.extend_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerBudget.parent_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerBudget.comparison_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerBudget.parent_budget_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerBudget.comparison_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerBudget.early_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.randomSite_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.randomSite_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.entryChannel_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.matrix_information' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.matrix_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.marksOf_assemble' does not depend on any axioms
+'Reach285.Base.rawFive_assemble' depends on axioms: [propext, Quot.sound]
+'Reach285.Base.rawFive_views' does not depend on any axioms
+'Reach285.Base.marksOf_latent' does not depend on any axioms
+'Reach285.Base.latentPrior_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.conditional_eq_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.conditional_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.localRight_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.conditional_full_tv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.observation_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.observation_assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.originalJoint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.tv_originalJoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.tv_reweightedJoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.forcedJoint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.budget_nonneg_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.budget_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.lemma2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.lemma2_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.coherentA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.coherentB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.goodCopiesA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.goodCopiesB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedStep.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.lemma7_leaf_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.atSite_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.middle_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.leftFix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.rightFix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.pinned_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.pinned_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.pinned_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.forced_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.atSite_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.first_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.second_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.transfer_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.IsLaw.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.IsLaw.info_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.IsLaw.rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.hellingerSq_via_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.TwoSite.unif_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.TwoSite.corners_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.TwoSite.corners_hellinger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.TwoSite.switch_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.TwoSite.cost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.TwoSite.switch_information_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.TwoSite.switch_information' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ForceBits.baseline_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ForceBits.selected_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ForceBits.selected_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ForceBits.forced_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ForceBits.forced_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ForceBits.forced_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ForceBits.forced_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ForceBits.forced_matrix_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ForceBits.overwrite_matrix_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.mem_arcRow' depends on axioms: [propext, Quot.sound]
+'Reach285.mem_arcList' depends on axioms: [propext, Quot.sound]
+'Reach285.nodup_arcRow' depends on axioms: [propext, Quot.sound]
+'Reach285.nodup_arcList' depends on axioms: [propext, Quot.sound]
+'Reach285.arcList_split_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.arcList_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.arcList_split_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.mixture_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.info_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.relabel_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.relabel_obs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.relabel_Hu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Hu_error_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.R_cast' depends on axioms: [propext]
+'Reach285.RecGraph.Q_cast' depends on axioms: [propext]
+'Reach285.RecGraph.card_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.boxOf_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.actual_strict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.physicalBox_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.physical_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.weight_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.parent_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.weight_fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.budget_arith' depends on axioms: [propext, Quot.sound]
+'Reach285.RecGraph.weight_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.fits_leaf_budget' depends on axioms: [propext, Quot.sound]
+'Reach285.RecGraph.lemma8_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.mesh_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.three_pow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.scaled_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.leaf_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.mesh_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.root_error_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.root_Hu_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.product_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.InputFamily.raw_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.InputFamily.context_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.LocalKernels.run_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.InputFamily.jointInput_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.InputFamily.budget_eq_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.InputFamily.obs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.InputFamily.obs_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.InputFamily.obs_tv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.run_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.ofRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.source_ne_sink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.decode_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.decode_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.walk_to_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.root_zero_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.decode_view' depends on axioms: [propext, Quot.sound]
+'Reach285.ChangeLaw.record_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.actual_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.accepted_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.rejected_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.forget_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.accept_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.old_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.recordMass_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.actual_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.supported_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.decoded_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.takePrefix_trace' depends on axioms: [propext, Quot.sound]
+'Reach285.ChangeLaw.early_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeLaw.early_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.resample_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.sum_resample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.mass_mul_resample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RectSplit.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RectSplit.posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RectSplit.continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RectSplit.accepted_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.localRatio_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RectSplit.change_left_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RectSplit.expected_left_ratio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RectSplit.expected_right_ratio_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RectSplit.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.clip_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.sum_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.accepted_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.stopped_or_live' depends on axioms: [propext, Quot.sound]
+'Reach285.Schedule.not_stopped_live' depends on axioms: [propext, Quot.sound]
+'Reach285.Schedule.w_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.prefix_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.prefix_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.prefix_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.prefix_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.prefix_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.w_antitone_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.Z_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.exists_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.cut_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.cut_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.cut_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.cut_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.advance_antitone' depends on axioms: [propext, Quot.sound]
+'Reach285.Schedule.left_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.right_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.w_advance_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.w_advance_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.prefix_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.left_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.right_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.lemma9_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.root_valid' depends on axioms: [propext]
+'Reach285.Schedule.root_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.live_Z_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.limit_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.root_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.branch_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.limit_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Schedule.lemma9_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.vec_zeroDigit' depends on axioms: [propext]
+'Reach285.Geo.digit_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.ip_digit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.fibreIndex_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.best_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.best_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.count_le_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.count_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.prior_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.probe_put' depends on axioms: [propext]
+'Reach285.Matching.put_restore' depends on axioms: [propext, Quot.sound]
+'Reach285.Matching.resample_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.pairChannel_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.pairChannel_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.probe_unpack' depends on axioms: [propext, Quot.sound]
+'Reach285.Matching.pairChannel_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.mixture_unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.infoBits_unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.matching_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.sum_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.sum_pair_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.sum_cond_pair_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.average_cond_pair_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.splice_twice' depends on axioms: [propext, Quot.sound]
+'Reach285.Matching.alice_splice' depends on axioms: [propext, Quot.sound]
+'Reach285.Matching.bob_splice' depends on axioms: [propext, Quot.sound]
+'Reach285.Matching.marked_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.alice_put' depends on axioms: [propext, Quot.sound]
+'Reach285.Matching.bob_put' depends on axioms: [propext, Quot.sound]
+'Reach285.Matching.massOn_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.pairChannel_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.cost_eq_cond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.sum_switch_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.average_switch_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.trialLaw_isLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.trial_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.switchGap_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.average_switch_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.condition_matrix_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.push_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.infoBits_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Matching.condition_matrix_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerEmbedding.extraLaw_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerEmbedding.weight_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerEmbedding.context_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerEmbedding.central_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerEmbedding.run_inserted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerEmbedding.budget_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerEmbedding.budget_le_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerEmbedding.budget_le_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerEmbedding.recordChannel_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerEmbedding.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerEmbedding.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerEmbedding.late_decoded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.coherent_singleton' does not depend on any axioms
+'Reach285.RecGraph.good_singleton' depends on axioms: [propext]
+'Reach285.RecGraph.decode_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.walk_to_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.lemma7_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.lemma7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.input_graph_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.tv_positive_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.move_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.move_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.move_via_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.tv_mix_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.average_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.active_self' depends on axioms: [propext]
+'Reach285.OrFamily.active_other' depends on axioms: [propext]
+'Reach285.OrFamily.active_zero' depends on axioms: [propext]
+'Reach285.OrFamily.childLaws_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.raw_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.channel_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.plainContext_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.context_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.run_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.raw_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.info_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.parent_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.parent_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.obs_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.tv_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.parent_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.child_info_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.child_budget_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.child_budget_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OrFamily.lemma4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.good_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.radix_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.good_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.good_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.fullLaw_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.support_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.dirCardPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.graphSamples_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.H0_pos' depends on axioms: [propext]
+'Reach285.RecGraph.d0' depends on axioms: [propext]
+'Reach285.RecGraph.r0' depends on axioms: [propext]
+'Reach285.RecGraph.q0' depends on axioms: [propext]
+'Reach285.RecGraph.F0' depends on axioms: [propext]
+'Reach285.log_two_le_seven_tenths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.base_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.tagged_tv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Refines.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Transfer.joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.base_bound_of_refinements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.put_extend_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.visibleA_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.visibleB_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.fair_split_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.five_left_eq' depends on axioms: [propext, Quot.sound]
+'Reach285.five_right_eq' depends on axioms: [propext, Quot.sound]
+'Reach285.overwrite_assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.root_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.live_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.left_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.right_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.left_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.right_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.W_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.W_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.W_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.base_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.base_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.left_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.right_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.left_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.right_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Plan.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Plan.depth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Plan.fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.root_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.root_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Private.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.private_witness_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.graph_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.graph_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.local_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.posterior_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.infoBits_posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.prodMass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.prodMass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.marg_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.marg_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.marg_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.klBits_prod_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.klBits_prod_ge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.coordLaw_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.coordLaw_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.coordLaw_posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.coordLaw_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.sum_infoBits_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.sum_condInfoBits_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.prodMass_marg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.coordLaw_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Independent.sum_condInfoBits_le_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.merge_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.merge_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.merge_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.restMass_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.prodMass_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.prodMass_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.split_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.insertedChannel_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.inserted_marg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.inserted_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.inserted_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.coordinateJoint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.coordinate_info_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildProduct.coordinate_info_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.mean_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.mean_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.joint_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.joint_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.weighted_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.weighted_eq_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.conditioned_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.mean_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.weighted_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.second_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.variance_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.mean_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.tv_weighted_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.tv_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.tv_weighted_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.sum_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.macro_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Trace.virtual_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Trace.virtual_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.lemma6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OutputGap.tv_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OutputGap.push_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OutputGap.tv_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.fair_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.fair_mean_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.fair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.marked_is_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.marked_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.mean_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.needed_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.needed_union_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.moments_of_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.fair_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.fair_reweight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.inactive_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.inactive_unique' depends on axioms: [propext]
+'Reach285.Reweight.pairBits_ten' depends on axioms: [propext]
+'Reach285.Reweight.inactiveEvent_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.inactive_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.inactive_reweight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.LogBound.minor_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.LogBound.err_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.LogBound.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.LogBound.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.LogBound.minor_le_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.pinsker_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.pinsker_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.tv_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.tv_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.tv_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.fairBit_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.fairBit_information' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.fullWeight_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.fullRaw_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.project_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.truth_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.sim_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.conditional_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.fullWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.mean_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.sim_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.mean_sim_tv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.parent_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.parent_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.mean_true_tv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerError.conclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectBudget.blocks_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectBudget.marginal_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectBudget.revealed_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectBudget.subset_info_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectBudget.early_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectBudget.except_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectBudget.late_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectBudget.chosen_group_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectBudget.late_chosen_group_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.pairInfo_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.jointCondInfo_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.dropLast_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.condThird_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.jointCondInfo_condThird_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.correction_information_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.correction_information_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.tv_kernel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.mixture_tagged_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.reweighted_expect_overwrite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.tv_reweighted_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.latentEquiv_sample' depends on axioms: [Quot.sound]
+'Reach285.Base.sample_raw_views' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.rawFullLaw_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.inputJoint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.graphJoint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.lemma2_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.lemma2_samples_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.lemma2_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.code_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.correction_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.decode_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.decode_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.quant_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.accept_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.accept_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.accept_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.accept_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.rate_le_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.grid_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Correction.grid_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.lemma6_any_bridges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.zero_positions' depends on axioms: [propext, Quot.sound]
+'Reach285.RecGraph.Bridge.zero_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Bridge.zero_parent_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Bridge.matching_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.ordinary_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.ordinary_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Step.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Trace.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Trace.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Trace.entranceL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Trace.exitL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Trace.entranceB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Trace.exitB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Trace.entranceR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Trace.exitR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.public_left' depends on axioms: [propext]
+'Reach285.RecGraph.leaf_arc' depends on axioms: [propext, Quot.sound]
+'Reach285.RecGraph.success_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.base_raw_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.prodMass_pos_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.fork_raw_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.input_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Rectangular.addChoice' depends on axioms: [propext]
+'Reach285.Dialogue.rectangular' depends on axioms: [propext]
+'Reach285.push_isLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.groupWeight_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.swap_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.centralLaw_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.record_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.record_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.comparison_group_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.true_group_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.rect_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.parent_prefix_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.truePair_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.truePair_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.pair_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.late_joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.virtual_step_arith' depends on axioms: [propext, Quot.sound]
+'Reach285.macro_step_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Deterministic.atom_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Deterministic.push_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Deterministic.atom_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Deterministic.rectLaw_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Deterministic.identity_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Deterministic.unit_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Deterministic.push_tagged_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Deterministic.law_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeProtocol.strip_lift' depends on axioms: [propext]
+'Reach285.ChangeProtocol.prefix_self' depends on axioms: [propext, Quot.sound]
+'Reach285.ChangeProtocol.prefix_snoc' depends on axioms: [propext, Quot.sound]
+'Reach285.ChangeProtocol.journal_rect' depends on axioms: [propext]
+'Reach285.ChangeProtocol.kept_lift' depends on axioms: [propext]
+'Reach285.ChangeProtocol.now_rect' depends on axioms: [propext, Quot.sound]
+'Reach285.ChangeProtocol.shortAfter_rect' depends on axioms: [propext, Quot.sound]
+'Reach285.ChangeProtocol.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeProtocol.lift_snoc' depends on axioms: [propext, Quot.sound]
+'Reach285.ChangeProtocol.trace_early' depends on axioms: [propext, Quot.sound]
+'Reach285.ChangeProtocol.resume_true' depends on axioms: [propext]
+'Reach285.ChangeProtocol.resume_prefix' depends on axioms: [propext, Quot.sound]
+'Reach285.ChangeProtocol.resume_false' depends on axioms: [propext]
+'Reach285.ChangeProtocol.trace_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.kl_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.klBits_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.hellinger_term_le_kl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.hellingerSq_le_kl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.StateEmbedding.run_inserted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.IsLaw.type_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.mixture_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.infoBits_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.InputFamily.jointInput_dropLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.InputFamily.budget_pair_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Rounds.before_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.infoBits_equiv_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.tv_equiv_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.InputFamily.budget_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.InputFamily.obs_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.InputFamily.obs_tv_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Hu_of_Hlast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.key_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.key_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Public.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Private.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.arc_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Step.layer_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.projL_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.projB_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.projR_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Step.projectL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Step.projectB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Step.projectR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Plan.input_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.root_tree_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.nRoot_ge_two' depends on axioms: [propext, Quot.sound]
+'Reach285.RecGraph.root_vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.root_source_ne_sink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.root_samples_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.hellingerSq_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.root_diff_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.hellingerSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.hellinger_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.tv_sq_le_two_hellingerSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.hellinger_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.hellinger_cut_paste' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CorrectionLaw.decision_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CorrectionLaw.continuation_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CorrectionLaw.corrected_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CorrectionLaw.trueChannel_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CorrectionLaw.early_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CorrectionLaw.accepted_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CorrectionLaw.accepted_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CorrectionLaw.rejected_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.energy_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.ordinary_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.sq_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.sq_add_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.sq_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.macro_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.Ends.equation9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.Ends.child_error' depends on axioms: [propext, Quot.sound]
+'Reach285.Geo.Ends.YR_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.Ends.smallYL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.Ends.smallYR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.Ends.abs_le_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.Ends.cross_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.Ends.square_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.Ends.small_direction_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.Ends.virtual_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.Ends.same_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.base_input_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.base_public_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Public.layer_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Private.layer_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.base_public_kind' depends on axioms: [propext]
+'Reach285.RecGraph.base_input_kind' depends on axioms: [propext]
+'Reach285.RecGraph.Public.kind' depends on axioms: [propext]
+'Reach285.RecGraph.Private.kind' depends on axioms: [propext]
+'Reach285.RecGraph.public_kind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.input_kind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.ownership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.arc_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.no_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.forceMatrix_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.forceMatrix_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.forceMatrix_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.switch_budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.read_budget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Fits.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Fits.array' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Fits.fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Fits.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OutputGap.law_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OutputGap.law_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OutputGap.sum_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OutputGap.answer_mass_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OutputGap.correct_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OutputGap.tv_gt_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.entropyBits_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.massEntropy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.massEntropy_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.massEntropy_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.entropyBits_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.entropyBits_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.entropyBits_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.row_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.col_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.row_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.col_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.row_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.col_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.pairInfo_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.pairInfo_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.entropyBits_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.pairInfo_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.conditional_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.conditional_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.normalized_row_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.pairInfo_eq_infoBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.pairInfo_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.pairInfo_le_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.inactive_reverseIndex' depends on axioms: [propext]
+'Reach285.Reweight.reverseIndex_twice' depends on axioms: [propext]
+'Reach285.Reweight.sum_swapSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.swapSites_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.swapSites_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.withExtra_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.inactive_zero_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.forceZero_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.forceZero_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.forceZero_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.swapMatrix_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.swapMatrix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.twoZeros_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.swapSites_twoZeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedStep.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedClass.projectL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedClass.projectB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.MixedClass.projectR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.log_sum_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.weighted_log_le_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.entropyBits_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.entropyBits_le_log_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.mixture_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.mixture_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.mixture_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.infoBits_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.infoBits_eq_entropy_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.infoBits_le_log_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.infoBits_le_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.family_raw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.family_raw_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.family_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.family_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.family_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.family_tv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.lemma2_Hlast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.lemma2_Hu_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.extraLaw_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.context_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.stat_false' depends on axioms: [propext, Quot.sound]
+'Reach285.SelectorSwitch.stat_true_swap' depends on axioms: [propext, Quot.sound]
+'Reach285.SelectorSwitch.stat_true_self' depends on axioms: [propext, Quot.sound]
+'Reach285.SelectorSwitch.run_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.run_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.raw_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.info_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.tv_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.tv_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.first_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.exchange_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectorSwitch.equation4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.klBits_push_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.push_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.infoBits_push_output_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.push_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.rawFullLaw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.fullMarksBudget_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.rawLaw_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.rawRun_transcript' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.budget_transcript_le_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildSampling.uniform_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildSampling.prodLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildSampling.seedLaw_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildSampling.prodMass_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildSampling.merge_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildSampling.rectLaw_mix_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChildSampling.run_inserted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Rounds.seedMap_trace' depends on axioms: [Quot.sound]
+'Reach285.Base.Proc.transcript_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.rawPrior_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.rawRun_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.ctxLaw_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.matrixCtxLaw_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.prefixAt_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.prefix_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.matrixRun_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Base.Proc.matrix_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.flagLaw_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.flagLaw_dropLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.flagLaw_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.flagLaw_isLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.flagLaw_condLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.accepted_info_le_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.flag_info_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.dominated_info_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.jointCondInfo_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.accepted_information_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Rectangular.const' does not depend on any axioms
+'Reach285.Rectangular.precomp' does not depend on any axioms
+'Reach285.Rectangular.swap' does not depend on any axioms
+'Reach285.Rectangular.addLeft' does not depend on any axioms
+'Reach285.Rectangular.addRight' does not depend on any axioms
+'Reach285.Rectangular.fiber' does not depend on any axioms
+'Reach285.massOn_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.sum_massOn_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.sum_rectLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_of_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_precomp_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_sqrt_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_addRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.tv_rectLaw_addRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.tv_rectLaw_addLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.tv_rectLaw_simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.BasePadded.graph_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.BasePadded.stage_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.BasePadded.stage_zero' depends on axioms: [propext]
+'Reach285.BasePadded.stage_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.BasePadded.arc_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.BasePadded.exclusive' depends on axioms: [propext]
+'Reach285.BasePadded.no_loops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.BasePadded.local_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.BasePadded.visited_step' depends on axioms: [propext]
+'Reach285.BasePadded.reachable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.BasePadded.sample_raw_views' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeSampling.table_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeSampling.resample_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeSampling.coinLaw_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeSampling.leftMass_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeSampling.rightMass_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeSampling.rect_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeSampling.raw_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.ChangeSampling.view_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.digit_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.vec_injective' depends on axioms: [propext, Quot.sound]
+'Reach285.Geo.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.sq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.ip_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.ip_add_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.ip_sub_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.ip_sub_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.ip_scale_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.ip_scale_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.ip_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.ip_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.ip_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.sq_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.sq_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.sq_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.R_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.Q_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.pos_next' depends on axioms: [propext, Quot.sound]
+'Reach285.Geo.clock_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.child_pos_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.child_pos_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.child_clock_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.child_clock_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.digit_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.decode_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.decode_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.lemma5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.lemma5_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Geo.adjacent_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.FiveLayers.endpoints_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.FiveLayers.graph_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.FiveLayers.no_loops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.FiveLayers.exclusive' depends on axioms: [propext]
+'Reach285.FiveLayers.local_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.FiveLayers.invariant' depends on axioms: [propext]
+'Reach285.FiveLayers.pair_ones' depends on axioms: [propext]
+'Reach285.FiveLayers.visited_step' depends on axioms: [propext]
+'Reach285.FiveLayers.reachable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.FiveLayers.location_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.FiveLayers.law_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.cast_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.growth_bound_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.growth_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.growth_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.count_cast_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.d_cast_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.F_cast_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.growth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.growth_exponent' depends on axioms: [propext, Quot.sound]
+'Reach285.RecGraph.two_pow_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.two_pow_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.boundRatio_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.boundRatio_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.boundRatio_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Node.W_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.W_lower_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.left_exact_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.GoodNode.right_exact_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.left_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.right_ratio_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.right_ratio_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.nat_le_pow_two' depends on axioms: [propext, Quot.sound]
+'Reach285.RecGraph.short_width_bound' depends on axioms: [propext, Quot.sound]
+'Reach285.RecGraph.additive_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.root_info_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.prefix_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.prefix_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.group_card0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Ainfo_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Binfo_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.mesh_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.leafError_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.errorBudget_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.errorBudget_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Plan.leaf_hu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.family_fork_Hu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.fork_Hu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.Plan.hu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.root_Hu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.errorBudget_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.errorBudget_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.marked_rect_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.massOn_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.rectLaw_mix_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.pin_comm' depends on axioms: [propext, Quot.sound]
+'Reach285.pin_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.setEntry_comm' depends on axioms: [propext, Quot.sound]
+'Reach285.jointCondInfo_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.jointCondInfo_le_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.jointCondInfo_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.jointCondInfo_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.jointCondInfo_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.jointCondInfo_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.jointCondInfo_chain_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.jointCondInfo_chain_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.JointInfo.condLast_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.success_logical' depends on axioms: [propext]
+'Reach285.RecGraph.reachable_rtc' depends on axioms: [propext]
+'Reach285.RecGraph.logicalArc_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.lemma7_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OutputGap.law_mul_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OutputGap.tv_mul_card_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.OutputGap.tv_fix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.late_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.CheckerLate.late_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectError.event_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectError.accepted_event_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectError.final_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.SelectError.lemma3_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.matrixPrior_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.resample_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.entry_overwrite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.entryChannel_overwrite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.matrix_probe_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.matrix_probe_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.sum_conditioned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.aux_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.original_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.conditioned_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.forget_conditioned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.tv_after_forget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.forget_revealed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.Reweight.compare_revealed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.physical_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.actual_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.actual_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.pos_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.decode_child_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.logical_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.physical_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach285.RecGraph.actual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Shared.length_le_height' depends on axioms: [propext, Quot.sound]
+'Reach250.Shared.root_length_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Shared.rootLayer_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Shared.rootLayer_sink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Shared.rootGraph_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Shared.rootGraph_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Shared.rootGraph_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Root.rootUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Root.rootNet_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Root.rootDistance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.Root.rootSample_distance' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+Verified 18 fixed files and 3 Lean definitions.
+Verified 101 ported #285 module hashes.
+Checked 1211 theorem reports. Axiom union: Classical.choice, Quot.sound, propext.
+Final solution: Classical.choice, Quot.sound, propext.
+Verified: solution : ¬ AtlasA.TCS6555.

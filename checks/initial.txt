@@ -1,0 +1,61 @@
+Verified 18 fixed files and 3 Lean definitions.
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checked 9 Git revisions.
++ lake build Reach250
+⚠ [2012/2023] Replayed Definitions.Def_TCS500_A_Foundations
+warning: Definitions/Def_TCS500_A_Foundations.lean:17:0: 'Mathlib.Data.Nat.Lattice' has been deprecated: please replace this import by
+
+import Mathlib.Order.Lattice.Nat
+Build completed successfully (2023 jobs).
++ lake env lean -DautoImplicit=false checks/Target.lean
+AtlasA.TCS6555 : Prop
+¬AtlasA.TCS6555 : Prop
+def AtlasA.TCS6555 : Prop :=
+∀ b ≥ 1,
+  ∃ A B K c,
+    ∀ (n : ℕ) (N : AtlasA.Net n) (id : Fin n → ℕ) (w : Fin n → Fin n → ℕ) (s : Fin n),
+      2 ≤ n →
+        AtlasA.simple N.g →
+          AtlasA.connected N.g →
+            AtlasA.idOK id →
+              AtlasA.weightsOK b N.g w →
+                AtlasA.protocol A N (AtlasA.weightedInput N id w [b, id s]) (some (B * AtlasA.logSize n))
+                  (K * (n.sqrt + AtlasA.diameter N.g) * AtlasA.logSize n ^ c) (1 - 1 / ↑n ^ 3) fun y =>
+                  ∀ (i : Fin n), y i = AtlasA.bin (AtlasA.weightedDist N.g w s i)
+'AtlasA.TCS6555' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lake env lean -DautoImplicit=false checks/Seed.lean
+'Reach250.cut_extend' depends on axioms: [propext, Quot.sound]
+'Reach250.countBound_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.probable_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.common_public_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.sufficient_b_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.id_succ_ok' depends on axioms: [propext]
+'Reach250.success_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.bin_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.read_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.virtual_step_arith' depends on axioms: [propext, Quot.sound]
+'Reach250.macro_step_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.weightedInput_congr' depends on axioms: [propext, Quot.sound]
+'Reach250.localAt_zero_congr' depends on axioms: [propext]
+'Reach250.delivered_length' depends on axioms: [propext]
+'Reach250.localAt_succ_congr' depends on axioms: [propext, Quot.sound]
+'Reach250.localAt_after_answer' depends on axioms: [propext]
+'Reach250.answer_stable' depends on axioms: [propext]
+'Reach250.byRound_pad' depends on axioms: [propext]
+'Reach250.region_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.block_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.central_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.walkCost_cons' depends on axioms: [propext]
+'Reach250.walk_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.weightedDist_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.weightedDist_le_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.weightedDist_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.weightedDist_eq_iff_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.tight_refl' does not depend on any axioms
+'Reach250.tight_prepend' depends on axioms: [propext]
+'Reach250.tight_trans' depends on axioms: [propext]
+'Reach250.project_tight' depends on axioms: [propext]
+'Reach250.lift_directed' depends on axioms: [propext]
+'Reach250.dist_iff_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.countBound_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach250.decision_on_finite_family' depends on axioms: [propext, Classical.choice, Quot.sound]

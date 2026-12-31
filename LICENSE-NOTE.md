@@ -1,0 +1,5 @@
+# Licensing and attribution
+
+The contributor has approved Apache-2.0 for the new original Lean proof, tools and repository documentation to the extent the contributor can grant rights, and CC BY 4.0 for the original manuscript at Hexagon. Third-party files retain their own attribution and licensing; see reference/LICENSE-Formalpedia.txt and reference/ORIGIN.md. Reach285/ includes ported material from the companion #285 project (Apache-2.0); see NOTICE-Shared285.txt and reference/common285.json. The replay export, if included, contains terms from Lean and Mathlib and other pinned dependencies; see verification/replay/licenses/ for those notices. No verifier executable or dependency source tree is redistributed. The separate Prove2Me deposit is subject to that service's terms. Hexagon's paper-only source ZIP does not include third-party Lean code.
+
+No private development drafts or raw research chats are included. The human contributor's rights in AI-generated material are asserted only to the extent such rights exist. See docs/AI_AND_REVIEW.md for attribution and review limits.

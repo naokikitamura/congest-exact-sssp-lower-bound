@@ -1,0 +1,74 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.88in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\title{An AI-led Lean formal disproof candidate for optimal exact single-source shortest paths in CONGEST}
+\author{Naoki Kitamura\\\small Human contributor and contact: \url{https://github.com/naokikitamura}}
+\date{31 December 2026}
+\setlength{\emergencystretch}{4em}
+\begin{document}
+\maketitle
+\begin{abstract}
+We describe an AI-led Lean proof candidate for TCS500 problem 250 (TCS-6555), the existence of a uniform randomized exact single-source shortest paths algorithm in CONGEST running in $O((\sqrt n+D)\operatorname{polylog} n)$ rounds on every eligible graph. The recorded formal proof negates the pinned official proposition already for linear integer weights. It uses the finite communication hardness construction shared with the companion directed reachability proof, but not the streaming theorem itself. A weighted graph with public topology, a potential-based exact distance test and a blocked communication simulation give the contradiction. The direct proof was freshly checked by Lean, and the exported terms were accepted by Nanoda and con-ron. Formal verification does not establish novelty or equivalence to every informal algorithmic model; external assessment is pending. The human contributor has not completed detailed understanding or scrutiny of the proof.
+\end{abstract}
+\noindent\textbf{Keywords:} CONGEST; exact shortest paths; communication complexity; lower bounds; Lean; AI-led research.\\
+\textbf{MSC 2020:} 68Q11, 68R10, 68Q17, 03B35.
+\section{Target and prior work}
+Let $n$ denote the number of vertices and $D$ the hop diameter of a connected, simple, undirected weighted graph. The goal of TCS-6555 \cite{tcs,formal} is a uniform randomized algorithm that, for every fixed integer weight exponent $b\ge1$, returns all exact distances from a given source in $O((\sqrt n+D)\operatorname{polylog} n)$ rounds, for weights in $[0,n^b]$. The benchmark requires a worst-case round bound and simultaneous probability of correct outputs at least $1-n^{-3}$. Its model supplies distinct identifiers, local incident weights and the designated source identifier; the per-edge directed message length is at most $B\,\operatorname{logSize}(n)$ for constant $B$. Local computation is unrestricted but terminating. The formal definition uses the official protocol predicate.
+
+The usual $\widetilde\Omega(\sqrt n+D)$ lower bound does not exclude a matching polylogarithmic-overhead algorithm. The related-work discussion in Cao, Fineman and Russell \cite{cfr} documents this baseline; distributed exact SSSP upper bounds include the algorithm of Cao and Fineman \cite{cf} with $\widetilde O(\sqrt n+D+n^{2/5+o(1)}D^{2/5})$ rounds for directed graphs with polynomially bounded nonnegative integer weights. These are contextual comparisons, not an exhaustive current best-bound or priority survey. The present target concerns undirected weighted inputs, not an approximation problem.
+
+\begin{theorem}[Candidate statement, as recorded in the formal checkpoint]
+The proposition $\texttt{AtlasA.TCS6555}$ is false. More precisely, its specialization to $b=1$ is false: for every uniform local program and fixed constants $B,K,c$ there is an eligible input for which the official round and correctness requirements cannot both hold, with round bound\[K(\lfloor\sqrt n\rfloor+D)\operatorname{logSize}(n)^c.\]
+\end{theorem}
+The code states \verb|solution : Not AtlasA.TCS6555| with Lean's negation notation instead of \verb|Not|. Its proof is \verb|Reach250.sufficient_b_one| applied to \verb|Reach250.Root.no_linear_weights|. No additional hypothesis is present.
+\section{Shared finite hardness}
+Use the same finite raw-input family and scheduled communication construction as the companion artifact for TCS-6556. For $k\ge12$, put
+\[
+ r=2^k,\quad N=2^{393216k},\quad L=Nr,\quad H=Lr,\quad n=16L^2,\quad T=H/4.
+\]
+Here $N$ counts vertices of the underlying directed graph and $n$ counts communication-network vertices. In the shared modules the theorem \verb|root_Hu_small| controls the final observation variation by $1/6$ for the prescribed $r$-round communication class and budget profile \verb|rootInfo|. In particular positive prefixes are allowed the budget $N2^{8192k}=Nr^{8192}$. Unlike a direct implication from the streaming-machine theorem, this uses the same deeper communication theorem with its own actual two-party protocol. The 101 imported common modules and their source provenance are in the companion archive.
+\section{Graph gadget and exact distance}
+The root graph has public layers, and its local arc generators depend respectively on Alice's and Bob's private raw inputs. Let $\ell(v)$ be its layer and $q$ its terminal layer. Every actual arc proceeds one layer. In the communication graph each original vertex $v$ has two tracks of length $H$ with opposite orientations (the physical edges are undirected). Along the tracks define a potential $\phi$ by
+\[
+ \phi(v,a,j)=\ell(v)(H+1)+
+ \begin{cases}j,&a=0,\\ H-j,&a=1.\end{cases}
+\]
+Auxiliary vertices have potential zero. Undirected track edges have weight one. At a fixed side the corresponding entry and exit are joined with weight $H$. On each side, an eligible consecutive-layer pair has a public edge from the exit for $u$ to the entry for $v$; its weight is one if the arc belongs to that side and $n$ otherwise. Public auxiliary edges of weight $n$ provide short hop routes. All weights lie in $[0,n]$. Only weights at the two end columns depend on private inputs, and the topology and identifiers are fixed.
+
+For each ordered adjacent pair $x,y$ the proof establishes $\phi(y)\le\phi(x)+w(x,y)$. A walk from the source of potential zero therefore has weight at least the target potential. Equality implies every step is tight. Tracks and end transitions preserve or progress along a valid directed arc when projected back to the original graph. A heavy edge cannot be tight because all potentials are strictly below $n$. Conversely, a directed path can be lifted through tight tracks and proper side transitions. Consequently
+\[
+ d_w(s',t')=q(H+1)+H\quad\Longleftrightarrow\quad
+ s\text{ reaches }t.
+\]
+This is the exact statement \verb|rootDistance_iff|, and the raw-input label is identified by
+\verb|rootSample_distance|.
+
+Relay vertices are placed at columns $iL$, $0\le i\le r$. Dedicated paths of length $L$ connect the relays to a center; fixed padding, including leaves, gives exactly $16L^2$ vertices. Each track vertex can reach a relay column within $L-1$ steps, then the relay in one step and the center in another $L$ steps. The remaining auxiliary vertices also meet the center-distance bound. The formal declarations \verb|rootNet_legal| and \verb|net_diameter| certify a connected simple network with $D\le4L$ and legal weights. No matching lower bound on $D$ is required for the argument.
+\section{Block communication simulation}
+Let $P$ be an alleged uniform program and $W=B\operatorname{logSize}(n)$ its message-bit bound. The exact SSSP output at the fixed sink is converted into one bit by comparing its encoded distance to the known target potential. Extend the run to the public cutoff $T$ under the official execution semantics. The proof constructs a single finite coin-table space for all pairs of raw inputs, sufficient to retain probability strictly larger than $7/12$ for this bit on the labeled support.
+
+The distributed computation is simulated in blocks of $L$ rounds, numbering $m=r/4$ before the cutoff. The locality and ownership lemmas show that each side's necessary boundary records over the block depend only on its private input, shared random table and earlier transcript. In particular, a record is not chosen with access to the other side's unknown input. In the fixed-transcript construction choose a consistent representative for each reachable history, and a default for an unreachable one; uniqueness lemmas guarantee that the resulting local message functions generate the real trace. See \verb|FixedTranscript|, \verb|BlockProtocol.left_unique|, \verb|right_unique| and \verb|play_trace|. Each side encodes a bounded-length message injectively into $W+1$ bits. Both sides reserve $(r+1)L$ slots per block, blanking unused ones, and Alice reserves an output bit. The final transcript has $r$ simultaneous rounds, including the output and padding.
+\[
+ \text{width}\le r[2(W+1)(r+1)L+1]\le Nr^{8192}
+ \qquad(W+1\le r).
+\]
+The second inequality is \verb|padded_records_fit|; \verb|block_budget| converts width into the required conditional-information bound on every prefix.
+
+For a fixed program and fixed $B,K,c$, the logarithm of $n$ is linear in $k$, whereas $r$ grows exponentially. As $\sqrt n=4L$ and $D\le4L$, the asserted round bound is at most $8KL\operatorname{logSize}(n)^c$. For sufficiently large $k$, this is at most $T=Lr/4$, and $W+1\le r$. This is \verb|eventual_parameters|. Therefore the two-party experiment meets the exact budget and round hypotheses of the common finite hardness theorem. Correctness yields a distinction of the final transcript observation exceeding $1/6$. The finite experiment theorem \verb|obs_gap| proves the strict gap; \verb|root_Hu_small| gives the opposite inequality. The proof \verb|root_contradiction| uses the same finite sample and coin spaces in both inequalities. This contradiction closes the $b=1$ case and hence the full target.
+\section{Certificate and limitations}
+The source uses Lean 4.33.1 with Mathlib commit \verb|0df444a360eaa60ab8c11dca51a86af692955474|. The frozen original checkpoint records a successful 2,144-job integrated build and 1,211 axiom reports. A fresh modular rebuild with pinned dependency caches was stopped before completion (see partial log); the archived checkpoint build succeeded. The separately compiled immutable direct payload passed Lean type and axiom checking. Nanoda (0.4.33) accepted 22,380 exported declarations with no errors. con-ron independently accepted the same export in verified mode (exit 0; 21023 declarations). No remote Prove2Me acceptance, TCS500 recognition, comprehensive novelty review or completed human mathematical scrutiny is claimed. The final reported dependencies are \verb|propext|, \verb|Classical.choice| and \verb|Quot.sound|. The three normalized definition bodies and the positive theorem stub were retrieved anew from the pinned Formalpedia snapshot; SHA-256 and the normalized bodies match the archived records. The direct payload SHA-256 is \texttt{d80bf644ae854f58e577fce02f986998}\allowbreak\texttt{cbfee1ee4e5672c5fc2c37fcd9dc903a}. The alternative checkers inspect the term export; their acceptance is conditional on the correctness of the target definition and export transport. An additional syntactic expansion of the quantified official target was checked. The independent checker reports apply specifically to the direct payload and do not by themselves constitute scholarly review.
+
+This result, if independently reproduced and found to match the intended model, would rule out a general $\widetilde O(\sqrt n+D)$ exact SSSP algorithm even with linear weights, surpassing the qualitative obstruction supplied by the familiar baseline lower bound. We do not assert a tight general tradeoff for all $n,D$, a stronger quantitative exponent, or a solution to approximate SSSP. We make no priority claim pending a fuller literature and model audit.
+\section*{AI and human contribution disclosure}
+The research was AI-led; the human contributor Naoki Kitamura selected the problem, directed work, managed progress and decided to prepare the work for public scrutiny. The contributor reports using GPT-6.3 Astra (ChatGPT) for this research, including proof development, writing, Lean implementation and verification assistance. Exact model/run assignments are not documented here. The recorded formal checks are outputs of formal verification software, not a language model's assertion of correctness. The human contributor has not completed detailed mathematical understanding or review of this proof. The intended submission labels are primarily AI-generated text and no parts fully understood, subject to confirmation at submission. External reviewers are invited to check in particular the shared hardness, public graph gadget, block communication simulation and finite randomness bridge.
+\section*{Artifact and contact}
+A separate TCS-6555 source archive accompanies the TCS-6556 artifact. This is a separate formal proposition, release and report. The companion project/contact is \href{https://github.com/naokikitamura/directed-reachability-streaming-lower-bound}{GitHub: directed-reachability-streaming-lower-bound}. The designated versioned repository for this proof is \url{https://github.com/naokikitamura/congest-exact-sssp-lower-bound/releases/tag/v1.0.0}. The companion \#285 release is \url{https://github.com/naokikitamura/directed-reachability-streaming-lower-bound/releases/tag/v1.0.0}. The companion result is cited for provenance, not invoked as an already accepted theorem.
+\begin{thebibliography}{9}
+\bibitem{cfr} N. Cao, J. T. Fineman and K. Russell. Brief announcement: An improved distributed approximate single-source shortest paths algorithm. PODC 2021. \url{https://doi.org/10.1145/3465084.3467945}.
+\bibitem{cf} N. Cao and J. T. Fineman. Parallel exact shortest paths in almost linear work and square root depth. SODA 2023, pp. 4354--4372. \url{https://doi.org/10.1137/1.9781611977554.ch166}.
+\bibitem{tcs} V. Rozho\v{n}. TCS500, TCS-6555. \url{https://vaclavrozhon.github.io/TCS500/#TCS-6555}.
+\bibitem{formal} Prove2Me/Formalpedia. TCS500.Atlas.TCS6555. \url{https://prove2.me/theorems/4b267f4b-b28b-5d8a-8ffd-98df2d0236d4}. Fixed source hashes are in the accompanying archive.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,7 @@
+#285: 128 Lean files scanned (definitions, proof modules, root imports); source token findings {}
+#250: 132 Lean files scanned (definitions, proof modules, root imports); source token findings {}
+#250 shared Reach285 files: 101; byte-identical to #285 public source: 93; modified/other: ['ArcSplit.lean', 'Marginal.lean', 'BaseSamples.lean', 'FiniteWidth.lean', 'OutputGap.lean', 'Samples.lean', 'Rectangle.lean', 'FiveLayers.lean']
+#285 frozen ZIP SHA-256: 71bf5e482a433dd559ab6c69f80332015af9a36fa3ef4de31d8e585ae60b551d
+#250 input ZIP SHA-256: f78ff11cccc86ba65790c29db2101b6d29fbf5c5aa2bd373704f07c6417e9d8a
+Previous GitHub download SHA-256: cf2fce6a3fae8cb73a401f8bf0ea20adf8b90804eda22bd692cf1cc38c97d491
+Lexical scan is not a kernel check, but distinguishes comments and string contents from the named placeholder/axiom tokens. The archived axiom audits concern the final theorem and checked declarations.

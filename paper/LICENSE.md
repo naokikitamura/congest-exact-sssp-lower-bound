@@ -1,0 +1,2 @@
+# Manuscript license
+Naoki Kitamura (human contributor/contact) licenses the original manuscript text, to the extent covered by copyright and to the extent the contributor can grant rights, under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/. This license does not replace the Apache-2.0 terms on the Lean proof, official definitions, or other upstream works. AI-led contributions and human review limits are disclosed in the manuscript.
