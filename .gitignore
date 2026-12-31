@@ -1,0 +1,16 @@
+.lake/
+*.olean
+*.ilean
+*.olean.*
+__pycache__/
+.DS_Store
+*.log
+*.aux
+.env
+credentials.json
+submission_receipt.json
+
+# Keep archived verification logs under version control.
+!verification/**/*.log
+
+submission_attempt.json
